@@ -1,0 +1,169 @@
+/* CONFIGURAÇÃO GERAL */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #172033;
+    margin: 0;
+    padding: 30px;
+}
+
+
+/* TÍTULO */
+
+h1 {
+    text-align: center;
+    color: #0284c7;
+    margin-bottom: 25px;
+}
+
+
+/* FORMULÁRIO */
+
+form {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+
+/* FIELDSET */
+
+fieldset {
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* LEGEND */
+
+legend {
+    background-color: #e0f2fe;
+    color: #0284c7;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+
+/* LABEL */
+
+label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+
+/* CAMPOS DE TEXTO, EMAIL, DATA E SENHA */
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="password"],
+select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+
+    margin-top: 6px;
+    padding: 10px 12px;
+
+    background-color: #f8fafc;
+    color: #172033;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+
+    font-size: 15px;
+}
+
+
+/* EFEITO HOVER NOS CAMPOS */
+
+input[type="text"]:hover,
+input[type="email"]:hover,
+input[type="date"]:hover,
+input[type="password"]:hover,
+select:hover {
+    background-color: #f1f5f9;
+}
+
+
+/* EFEITO FOCUS */
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+input[type="password"]:focus,
+select:focus {
+    outline: none;
+    border-color: #0284c7;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.20);
+}
+
+
+/* GRUPOS DE RADIO E CHECKBOX */
+
+.grupo p {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+
+label.opcao {
+    display: inline-block;
+    width: auto;
+    margin-right: 20px;
+    font-weight: normal;
+}
+
+
+/* RADIO E CHECKBOX */
+
+input[type="radio"],
+input[type="checkbox"] {
+    cursor: pointer;
+}
+
+
+/* CAMPO DE ARQUIVO */
+
+input[type="file"] {
+    display: block;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+
+/* BOTÃO ENVIAR */
+
+input[type="submit"] {
+    display: block;
+    width: 100%;
+
+    padding: 12px 24px;
+
+    background-color: #0284c7;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* HOVER DO BOTÃO */
+
+input[type="submit"]:hover {
+    background-color: #0369a1;
+}
